@@ -1,0 +1,22 @@
+name: labexam2_regidor
+description: Single-page To-Do List app with Flutter and Firebase Firestore (CRUD).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  firebase_core_platform_interface: ^6.0.3
+
+flutter:
+  uses-material-design: true
